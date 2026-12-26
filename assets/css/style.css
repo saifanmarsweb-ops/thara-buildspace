@@ -1628,7 +1628,15 @@ img {
   color: var(--color-muted);
 }
 
+.choroo-product-details-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 .choroo-product-name {
+  min-width: 0;
   font-size: 1.2rem;
   font-weight: 700;
   color: var(--color-ink);
@@ -1639,6 +1647,8 @@ img {
   font-size: 0.96rem;
   font-weight: 600;
   color: var(--color-gold-deep);
+  text-align: right;
+  white-space: nowrap;
 }
 
 /* =========================================================
@@ -2192,6 +2202,22 @@ img {
     display: inline-flex;
     padding: 8px 12px;
     font-size: 0.74rem;
+  }
+
+  .choroo-product-info {
+    padding: 18px 16px 20px;
+  }
+
+  .choroo-product-details-row {
+    gap: 8px;
+  }
+
+  .choroo-product-name {
+    font-size: clamp(1rem, 4.5vw, 1.2rem);
+  }
+
+  .choroo-product-price {
+    font-size: clamp(0.78rem, 3.4vw, 0.96rem);
   }
 
   .hero-banner {

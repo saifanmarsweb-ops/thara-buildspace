@@ -123,8 +123,10 @@ export default function FeaturedProductsSection() {
                   <strong>{product.rating}</strong>
                   <span className="reviews">({product.reviews})</span>
                 </div>
-                <h3 className="choroo-product-name">{product.name}</h3>
-                <p className="choroo-product-price">{product.price}</p>
+                <div className="choroo-product-details-row">
+                  <h3 className="choroo-product-name">{product.name}</h3>
+                  <p className="choroo-product-price">{product.price}</p>
+                </div>
               </div>
             </article>
           ))}
