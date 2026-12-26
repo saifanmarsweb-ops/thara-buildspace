@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antra – Interior Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Left: Logo + Nav -->
+      <div class="header-left">
+        <a href="#" class="brand-logo" aria-label="Antra Home">
+          <svg class="brand-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 11.5C5 9.5 6.8 8 9 8H13.5C15 8 16 9.5 16 11C16 12.5 17 14 18.5 14H23C25.2 14 27 12.5 27 10.5" stroke="#CAA974" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M5 18.5C5 20.5 6.8 22 9 22H12.5C14.5 22 16 20.5 16 18.5C16 16.5 17.5 15 19.5 15H23C25.2 15 27 16.5 27 18.5" stroke="#CAA974" stroke-width="3.2" stroke-linecap="round" opacity="0.75"/>
+          </svg>
+          <span>antra</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li class="has-dropdown">
+              <a href="#" class="active">Home <span class="chevron">&#8964;</span></a>
+              <ul class="dropdown">
+                <li><a href="#">Home 01</a></li>
+                <li><a href="#">Home 02</a></li>
+                <li><a href="#">Home 05</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="#">Services <span class="chevron">&#8964;</span></a>
+              <ul class="dropdown">
+                <li><a href="#">Interior Design</a></li>
+                <li><a href="#">Architecture</a></li>
+                <li><a href="#">Space Planning</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="#">Portfolio <span class="chevron">&#8964;</span></a>
+              <ul class="dropdown">
+                <li><a href="#">Residential</a></li>
+                <li><a href="#">Commercial</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="#">Pages <span class="chevron">&#8964;</span></a>
+              <ul class="dropdown">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">FAQ</a></li>
+              </ul>
+            </li>
+            <li class="has-dropdown">
+              <a href="#">Blog <span class="chevron">&#8964;</span></a>
+              <ul class="dropdown">
+                <li><a href="#">Blog Grid</a></li>
+                <li><a href="#">Blog Details</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right: Phone + CTA + Icons -->
+      <div class="header-right">
+        <a href="tel:+480123678900" class="header-phone">
+          <svg class="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-meta">
+            <small>Call Us Phone</small>
+            <strong>(+480) 123 678 900</strong>
+          </span>
+        </a>
+
+        <a href="#contact" class="btn-gold">Get In Touch</a>
+
+        <button class="icon-btn" id="menuToggle" aria-label="Open Menu">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="7" cy="7" r="2.2"></circle>
+            <circle cx="17" cy="7" r="2.2"></circle>
+            <circle cx="7" cy="17" r="2.2"></circle>
+            <circle cx="17" cy="17" r="2.2"></circle>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Offcanvas Mobile Drawer -->
+  <aside class="offcanvas" id="offcanvasMenu" aria-hidden="true">
+    <div class="offcanvas-header">
+      <span class="brand-logo">antra</span>
+      <button class="overlay-close" id="menuClose" aria-label="Close Menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Pages</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="offcanvas-footer">
+      <p>Call Us: <strong>(+480) 123 678 900</strong></p>
+      <a href="#contact" class="btn-gold">Get In Touch</a>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-watermark" aria-hidden="true">Interior</div>
+
+    <div class="container hero-container">
+      <div class="hero-main">
+        <!-- Left Headline Column -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            FAST AND RELIABLE
+          </div>
+
+          <h1 class="hero-title">
+            The Art Of <span class="text-gold">Stunning</span><br />
+            <span class="text-gold">Interior</span> Design
+          </h1>
+        </div>
+
+        <!-- Right Floating Glass Card -->
+        <article class="hero-card">
+          <div class="hero-card-thumb">
+            <img
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=80"
+              alt="Modern dark dining interior"
+            />
+          </div>
+          <div class="hero-card-body">
+            <h3>Project Excellence</h3>
+            <p>We create timeless and sustainable architectural designs</p>
+            <a href="#portfolio" class="card-link">Our Projects</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="hero-bottom">
+        <p class="hero-subtext">
+          Whether it's your home, office, or a commercial project, we are always dedicated to bringing your vision to life.
+        </p>
+
+        <a href="#counsel" class="btn-outline-pill">
+          <span>Take Counsel</span>
+          <span class="btn-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="8 7 17 7 17 16"></polyline>
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left Column -->
+        <div class="about-left">
+          <div class="section-badge">
+            <span class="dot"></span>
+            ABOUT ANTRA
+          </div>
+
+          <div class="about-image-left">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80"
+              alt="Loft living room with leather sofa"
+            />
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="about-right">
+          <h2 class="about-title">
+            We Shape <span class="text-gold">Interior Designs,</span><br />
+            <span class="text-gold">Crafting</span> Timeless And<br />
+            Inspiring Spaces
+          </h2>
+
+          <div class="about-content-row">
+            <div class="about-text">
+              <p class="about-lead">
+                Whether it's your home, office, or a commercial project, we are always dedicated to bringing your vision to life.
+              </p>
+              <p class="about-desc">
+                Our mission is to create designs that make an impact. We aim to help businesses enhance their identity and communicate their story through sleek and functional design. Whether it's branding, web design, or UI/UX, we prioritize clarity, simplicity, and quality to ensure your brand connects with its audience in the most effective way.
+              </p>
+
+              <a href="#about-details" class="btn-outline-pill btn-outline-dark">
+                <span>More About Us</span>
+                <span class="btn-arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="8 7 17 7 17 16"></polyline>
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="about-image-right">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+                alt="Modern double-height interior space"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
