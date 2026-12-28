@@ -5,7 +5,7 @@ const featuredArticle = {
   title: "How To Create a Cozy Scandinavian Living Room in 2026",
   excerpt:
     "Explore the timeless principles of Nordic design — warmth, simplicity and purposeful furniture that makes a house feel like home.",
-  author: "Elin Hart",
+  author: "Ananya Rao",
   authorImg:
     "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa2307d397c349fca994324_Author_5.png",
   date: "Sep 10th, 2026",

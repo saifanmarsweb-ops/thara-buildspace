@@ -1,8 +1,15 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+
 const navigationItems = [
   {
     label: "Home",
-    href: "#home",
-    active: true
+    href: "/"
+  },
+  {
+    label: "About",
+    href: "/about"
   },
   {
     label: "Spaces",
@@ -39,12 +46,21 @@ const navigationItems = [
 ];
 
 export default function Navigation() {
+  const pathname = usePathname();
+
   return (
     <nav className="main-nav" aria-label="Primary Navigation">
       <ul className="nav-list">
-        {navigationItems.map(({ label, href, active, items }) => (
+        {navigationItems.map(({ label, href, items }) => (
           <li className={items ? "has-dropdown" : undefined} key={label}>
-            <a className={active ? "active" : undefined} href={href}>
+            <a
+              className={
+                href === "/"
+                  ? pathname === "/" ? "active" : undefined
+                  : pathname === href ? "active" : undefined
+              }
+              href={href}
+            >
               {label}
               {items && (
                 <span className="chevron" aria-hidden="true">

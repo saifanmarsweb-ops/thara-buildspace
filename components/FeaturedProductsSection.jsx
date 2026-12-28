@@ -3,7 +3,7 @@ import Image from "next/image";
 const products = [
   {
     name: "Cozy Curve Sofa",
-    price: "$ 1,240.00 USD",
+    price: "₹ 48,500",
     rating: "4.9",
     reviews: "128",
     badge: "Best Seller",
@@ -12,7 +12,7 @@ const products = [
   },
   {
     name: "Arcus Two-Seater",
-    price: "$ 1,480.00 USD",
+    price: "₹ 64,900",
     rating: "4.9",
     reviews: "210",
     badge: null,
@@ -21,7 +21,7 @@ const products = [
   },
   {
     name: "Linen Loveseat",
-    price: "$ 980.00 USD",
+    price: "₹ 39,900",
     rating: "4.7",
     reviews: "74",
     badge: "Sale",
@@ -30,7 +30,7 @@ const products = [
   },
   {
     name: "Nordic Lounge Chair",
-    price: "$ 485.00 USD",
+    price: "₹ 24,500",
     rating: "4.8",
     reviews: "96",
     badge: "New",
@@ -39,7 +39,7 @@ const products = [
   },
   {
     name: "Soft Oak Remix",
-    price: "$ 585.00 USD",
+    price: "₹ 28,900",
     rating: "4.7",
     reviews: "64",
     badge: "Sale",
@@ -48,7 +48,7 @@ const products = [
   },
   {
     name: "Highback Glide",
-    price: "$ 420.00 USD",
+    price: "₹ 21,500",
     rating: "4.8",
     reviews: "73",
     badge: "New",

@@ -6,7 +6,7 @@ import Navigation from "./Navigation";
 
 function Brand({ compact = false }) {
   return (
-    <a href="#home" className={`brand-logo${compact ? " compact" : ""}`} aria-label="Thara Buildspace Home">
+    <a href="/" className={`brand-logo${compact ? " compact" : ""}`} aria-label="Thara Buildspace Home">
       <img
         src="/images/thara-logo.png"
         alt="Thara Buildspace Interior Design"
@@ -123,8 +123,8 @@ export default function Header() {
         </div>
         <ul className="mobile-nav">
           {[
-            { label: "Home", href: "#home" },
-            { label: "About Us", href: "#about" },
+            { label: "Home", href: "/" },
+            { label: "About Us", href: "/about" },
             { label: "What We Do", href: "#what-we-do" },
             { label: "Browse by Space", href: "#spaces" },
             { label: "Our Expertise", href: "#expertise" },

@@ -26,8 +26,13 @@ export default function AboutSection() {
               </svg>
               <div className="section-badge">
                 <span className="dot" />
-                ABOUT THARA BUILDSPACE
+                STARTED IN 2014
               </div>
+            </div>
+
+            <div className="about-experience">
+              <strong>26</strong>
+              <span>Years of<br />experience</span>
             </div>
 
             <div className="about-image-left">
@@ -64,7 +69,7 @@ export default function AboutSection() {
                 </p>
 
                 <Button
-                  href="#what-we-do"
+                  href="#philosophy"
                   variant="outline"
                   className="btn-outline-dark"
                 >

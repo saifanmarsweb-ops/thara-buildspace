@@ -99,7 +99,7 @@ export default function Footer() {
         <div className="container">
           <div className="struxora-footer-grid">
             <div className="struxora-footer-brand">
-              <a href="#home" className="footer-logo-lockup">
+              <a href="/" className="footer-logo-lockup">
                 <img
                   src="/images/thara-logo.png"
                   alt="Thara Buildspace Interior Design"
@@ -135,8 +135,8 @@ export default function Footer() {
             <div className="struxora-footer-col">
               <h4>Explore</h4>
               <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
                 <li><a href="#our-services">Services</a></li>
                 <li><a href="#spaces">Spaces</a></li>
                 <li><a href="#expertise">Expertise</a></li>

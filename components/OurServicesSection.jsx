@@ -97,7 +97,7 @@ export default function OurServicesSection() {
           </div>
 
           <div className="our-services-heading-wrap">
-            <span className="our-services-accent-dot" aria-hidden="true" />
+
             <h2 className="our-services-title" id="our-services-title">
               Explore Our
               <br />
