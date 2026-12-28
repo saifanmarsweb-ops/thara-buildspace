@@ -5,6 +5,7 @@ const spaces = [
     num: "01",
     title: "Living Room",
     subtitle: "Sofas, armchairs & statement accent pieces",
+    href: "/spaces/living-room",
     image:
       "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa659eb79cc6cc76853d21d_Category(Living%20room)%20image.webp",
     span: "space-tall"
@@ -67,7 +68,7 @@ export default function BrowseBySpaceSection() {
           {spaces.map((space) => (
             <a
               key={space.num}
-              href="#products"
+              href={space.href || "#products"}
               className={`choroo-space-card ${space.span}`}
             >
               <Image

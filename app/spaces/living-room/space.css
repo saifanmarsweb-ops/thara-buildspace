@@ -1,0 +1,916 @@
+/* =====================================================================
+   LIVING ROOM SINGLE SPACE PAGE (.sp-*) — Thara Buildspace Light Theme
+   Matches Home / About / Contact typography, #C9A452 gold & radii
+   ===================================================================== */
+
+.sp-page {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
+
+.sp-kicker {
+  display: inline-block;
+  font-family: var(--font-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
+
+.sp-section-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  margin: 16px 0 18px;
+}
+
+.sp-lead {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 520px;
+}
+
+/* 1. HERO (Matches About & Contact compact banner — min-height: 260px, h1: 2.5rem) */
+.sp-hero {
+  position: relative;
+  min-height: 260px;
+  margin-top: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background-color: #1c1915;
+}
+
+.sp-hero img {
+  object-fit: cover;
+  z-index: 1;
+}
+
+.sp-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+      rgba(18, 16, 13, 0.54) 0%,
+      rgba(18, 16, 13, 0.64) 100%);
+  z-index: 2;
+}
+
+.sp-hero-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 40px 20px;
+}
+
+.sp-hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-white);
+}
+
+.sp-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.sp-breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.sp-breadcrumb strong {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+/* 2. OVERVIEW SPLIT */
+.sp-overview {
+  background-color: var(--color-bg-soft);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 68px;
+  align-items: center;
+}
+
+.sp-highlights {
+  margin-top: 32px;
+  border-top: 1px solid var(--color-border);
+}
+
+.sp-highlight-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-hl-num {
+  font-family: var(--font-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  padding-top: 3px;
+}
+
+.sp-highlight-row h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.sp-highlight-row p {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.sp-overview-cta {
+  margin-top: 34px;
+}
+
+.sp-overview-media {
+  position: relative;
+  padding-bottom: 48px;
+  padding-left: 44px;
+}
+
+.sp-overview-main-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.sp-overview-inset-img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 48%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 6px solid var(--color-bg-soft);
+  box-shadow: var(--shadow-elevated);
+}
+
+.sp-overview-main-img img,
+.sp-overview-inset-img img {
+  object-fit: cover;
+}
+
+/* 3. FILTERABLE GALLERY */
+.sp-gallery {
+  background-color: var(--color-bg);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-gallery-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 44px;
+}
+
+.sp-gallery-header .sp-section-title {
+  margin-bottom: 0;
+}
+
+.sp-filter-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sp-filter-btn {
+  padding: 9px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.sp-filter-btn:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold-deep);
+}
+
+.sp-filter-btn.is-active {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.sp-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.sp-gallery-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sp-gallery-img {
+  position: relative;
+  aspect-ratio: 16 / 10.5;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg-linen);
+}
+
+.sp-gallery-img img {
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.sp-gallery-card:hover .sp-gallery-img img {
+  transform: scale(1.05);
+}
+
+.sp-gallery-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  font-family: var(--font-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  z-index: 2;
+}
+
+.sp-gallery-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.sp-gallery-meta h3 {
+  font-size: 1.24rem;
+  font-weight: 700;
+}
+
+.sp-gallery-meta span {
+  font-family: var(--font-primary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-gold-deep);
+}
+
+/* 4. WHAT WE DESIGN (4-column hairline grid) */
+.sp-elements {
+  background-color: var(--color-bg-linen);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-elements-header {
+  max-width: 660px;
+  margin-bottom: 52px;
+}
+
+.sp-elements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--color-border-strong);
+  border-left: 1px solid var(--color-border-strong);
+}
+
+.sp-element-cell {
+  border-right: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+  padding: 36px 28px;
+  background-color: var(--color-bg-soft);
+  transition: background-color var(--transition);
+}
+
+.sp-element-cell:hover {
+  background-color: var(--color-white);
+}
+
+.sp-el-num {
+  display: inline-block;
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  margin-bottom: 24px;
+}
+
+.sp-element-cell h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.sp-element-cell p {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+/* 5. CURATED PIECES (Reuses homepage 3-col .choroo-products-grid) */
+.sp-pieces {
+  background-color: var(--color-bg);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-pieces .sp-section-title {
+  margin: 0;
+}
+
+/* 6. OTHER SPACES */
+.sp-others {
+  background-color: var(--color-bg);
+  padding: 96px 0 84px;
+}
+
+.sp-others-header {
+  margin-bottom: 36px;
+}
+
+.sp-others-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.sp-other-card {
+  position: relative;
+  height: 300px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: block;
+  background-color: var(--color-bg-linen);
+}
+
+.sp-other-card img {
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.sp-other-card:hover img {
+  transform: scale(1.06);
+}
+
+.sp-other-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+      rgba(20, 18, 15, 0.1) 0%,
+      rgba(20, 18, 15, 0.74) 100%);
+}
+
+.sp-other-num {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  font-family: var(--font-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  z-index: 2;
+}
+
+.sp-other-body {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+  color: var(--color-white);
+}
+
+.sp-other-body h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 4px;
+}
+
+.sp-other-body p {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* =====================================================================
+   RESPONSIVE
+   ===================================================================== */
+@media (max-width: 1100px) {
+  .sp-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .sp-elements-grid,
+  .sp-others-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .sp-gallery-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sp-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .sp-hero {
+    min-height: 220px;
+    margin-top: 84px;
+  }
+
+  .sp-overview,
+  .sp-gallery,
+  .sp-elements,
+  .sp-pieces,
+  .sp-others {
+    padding: 68px 0;
+  }
+
+  .sp-overview-media {
+    padding-left: 0;
+    padding-bottom: 0;
+  }
+
+  .sp-overview-main-img {
+    aspect-ratio: 4 / 3.4;
+  }
+
+  .sp-overview-inset-img {
+    position: relative;
+    width: 100%;
+    margin-top: 16px;
+    border: none;
+  }
+
+  .sp-elements-grid,
+  .sp-others-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-other-card {
+    height: 240px;
+  }
+}
+
+
+/* =====================================================================
+   SEO CONTENT SECTIONS — Cost Guide, Materials, FAQs
+   (Trends & Turnkey reuse homepage .struxora-expertise-* & .antra-services-*)
+   ===================================================================== */
+
+/* COST GUIDE (Reuses About 02 — Our Philosophy 3-card linen layout) */
+.sp-cost {
+  background-color: #ffffff;
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-cost-header {
+  max-width: 720px;
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.sp-cost-sub {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.sp-cost-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.sp-cost-card {
+  background-color: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 36px 34px 40px;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.sp-cost-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+  border-color: var(--color-gold-border);
+}
+
+.sp-cost-num {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+}
+
+.sp-cost-line {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--color-gold);
+  margin: 16px 0 24px;
+}
+
+.sp-cost-card h3 {
+  font-size: 1.28rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.sp-cost-price {
+  font-family: var(--font-primary);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  margin-bottom: 14px;
+}
+
+.sp-cost-desc {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.sp-cost-note {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+
+/* MATERIALS & CRAFT (Reuses About 06 — How It's Made alternating rows) */
+.sp-materials {
+  background-color: var(--color-bg-soft);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-materials-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 56px;
+}
+
+.sp-materials-sub {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.sp-materials-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sp-material-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.sp-material-row.is-reverse .sp-material-img {
+  order: 2;
+}
+
+.sp-material-row.is-reverse .sp-material-card {
+  order: 1;
+}
+
+.sp-material-img {
+  position: relative;
+  min-height: 390px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg-linen);
+}
+
+.sp-material-img img {
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.sp-material-row:hover .sp-material-img img {
+  transform: scale(1.04);
+}
+
+.sp-material-pill {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  font-family: var(--font-primary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  z-index: 2;
+}
+
+.sp-material-pill .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-gold);
+}
+
+.sp-material-card {
+  background-color: #f2eee8;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 48px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sp-material-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.sp-material-num {
+  font-family: var(--font-primary);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: rgba(201, 164, 82, 0.55);
+  line-height: 1;
+}
+
+.sp-material-line {
+  width: 34px;
+  height: 1px;
+  background-color: var(--color-border-strong);
+}
+
+.sp-material-kicker {
+  font-family: var(--font-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+
+.sp-material-card h3 {
+  font-size: clamp(1.55rem, 2.3vw, 2.05rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+}
+
+.sp-material-card p {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  margin-bottom: 26px;
+}
+
+.sp-material-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.sp-material-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  font-family: var(--font-primary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+/* FAQ ACCORDION (Reuses Contact FAQ pattern) */
+.sp-faq {
+  background-color: var(--color-bg-soft);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-faq-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.sp-faq-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.sp-faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sp-faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  transition: color var(--transition);
+}
+
+.sp-faq-trigger:hover,
+.sp-faq-item.is-open .sp-faq-trigger {
+  color: var(--color-gold-deep);
+}
+
+.sp-faq-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-gold-deep);
+  flex-shrink: 0;
+  transition: all var(--transition);
+}
+
+.sp-faq-item.is-open .sp-faq-icon {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.sp-faq-answer {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  padding-bottom: 24px;
+  max-width: 680px;
+}
+
+/* Scoped background overrides on Living Room page only */
+.sp-page .struxora-expertise-section {
+  background-color: var(--color-bg);
+}
+
+.sp-page .antra-services-section {
+  background-color: var(--color-bg-soft);
+}
+
+/* Responsive for new SEO sections */
+@media (max-width: 1100px) {
+
+  .sp-cost-cards,
+  .sp-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sp-material-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-material-row.is-reverse .sp-material-img {
+    order: 1;
+  }
+
+  .sp-material-row.is-reverse .sp-material-card {
+    order: 2;
+  }
+}
+
+@media (max-width: 640px) {
+
+  .sp-cost,
+  .sp-materials,
+  .sp-faq {
+    padding: 68px 0;
+  }
+
+  .sp-cost-card {
+    padding: 28px 22px;
+  }
+
+  .sp-cost-price {
+    font-size: 1.3rem;
+  }
+
+  .sp-material-img {
+    min-height: 240px;
+  }
+
+  .sp-material-card {
+    padding: 32px 24px;
+  }
+
+  .sp-faq-trigger {
+    font-size: 1rem;
+    padding: 20px 0;
+  }
+
+  .sp-page .antra-service-row {
+    grid-template-columns: 36px 1fr;
+    gap: 14px;
+    padding: 20px 14px;
+  }
+
+  .sp-page .antra-service-row:hover,
+  .sp-page .antra-service-row.active {
+    padding-left: 18px;
+  }
+
+  .sp-page .antra-row-arrow {
+    display: none;
+  }
+}

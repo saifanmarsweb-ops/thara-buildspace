@@ -130,7 +130,7 @@ export default function Header() {
             { label: "Our Expertise", href: "#expertise" },
             { label: "Featured Products", href: "#products" },
             { label: "Stories & Inspiration", href: "#stories" },
-            { label: "Contact", href: "#contact" }
+            { label: "Contact", href: "/contact" }
           ].map((item) => (
             <li key={item.label}>
               <a href={item.href} onClick={() => setMenuOpen(false)}>

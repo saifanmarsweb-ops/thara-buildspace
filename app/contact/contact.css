@@ -1,0 +1,554 @@
+/* =====================================================================
+   CONTACT US PAGE (.ct-*) — Thara Buildspace Luxury Light Theme
+   Matches Home & About typography, #C9A452 gold palette, & border radii
+   ===================================================================== */
+
+.ct-page {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
+
+/* Shared Section Title & Body Typography (matches Home & About) */
+.ct-section-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  margin: 20px 0 18px;
+}
+
+.ct-lead {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 480px;
+}
+
+/* 1. HERO (Exact match to About hero — min-height: 260px, h1: 2.5rem) */
+.ct-hero {
+  position: relative;
+  min-height: 260px;
+  margin-top: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background-color: #1c1915;
+}
+
+.ct-hero img {
+  object-fit: cover;
+  z-index: 1;
+}
+
+.ct-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 16, 13, 0.56) 0%,
+    rgba(18, 16, 13, 0.62) 100%
+  );
+  z-index: 2;
+}
+
+.ct-hero-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 40px 20px;
+}
+
+.ct-hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-white);
+}
+
+.ct-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.ct-breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.ct-breadcrumb strong {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+/* 2. MAIN CONTACT INFO + FORM */
+.ct-main {
+  background-color: var(--color-bg-soft);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ct-main-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.ct-cards {
+  display: flex;
+  flex-direction: column;
+  margin-top: 38px;
+  border-top: 1px solid var(--color-border);
+}
+
+.ct-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  border-radius: 0;
+  transition: border-color var(--transition), padding-left var(--transition);
+}
+
+a.ct-card:hover {
+  border-bottom-color: var(--color-gold);
+  padding-left: 6px;
+}
+
+.ct-card-icon {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  color: var(--color-gold-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.ct-card-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ct-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ct-card-body small {
+  font-family: var(--font-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
+
+.ct-card-body strong {
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  word-break: break-word;
+}
+
+.ct-card-body span {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+/* Form Card */
+.ct-form-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 44px 42px;
+  box-shadow: var(--shadow-soft);
+}
+
+.ct-form-header {
+  margin-bottom: 28px;
+}
+
+.ct-form-header h3 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.ct-form-header p {
+  font-size: 0.94rem;
+  color: var(--color-muted);
+}
+
+.ct-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ct-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.ct-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ct-field span {
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.ct-field input,
+.ct-field select,
+.ct-field textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-bg-soft);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--color-ink);
+  outline: none;
+  transition: border-color var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+
+.ct-field input::placeholder,
+.ct-field textarea::placeholder {
+  color: #9a9285;
+}
+
+.ct-field input:focus,
+.ct-field select:focus,
+.ct-field textarea:focus {
+  border-color: var(--color-gold);
+  background-color: var(--color-white);
+  box-shadow: 0 0 0 3px rgba(201, 164, 82, 0.14);
+}
+
+.ct-field textarea {
+  resize: vertical;
+  min-height: 112px;
+}
+
+.ct-form-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.ct-submit-btn {
+  cursor: pointer;
+}
+
+.ct-dnd-note {
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--color-muted);
+}
+
+/* Success State */
+.ct-success {
+  text-align: center;
+  padding: 48px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.ct-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-gold-soft);
+  color: var(--color-gold-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ct-success-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.ct-success h3 {
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.ct-success p {
+  max-width: 390px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+  margin-bottom: 8px;
+}
+
+/* 3. FULL-WIDTH STUDIO MAP */
+.ct-map-section {
+  background-color: var(--color-bg);
+  padding: 88px 0 0;
+}
+
+.ct-map-card {
+  position: relative;
+  width: 100%;
+  height: 460px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  background-color: var(--color-bg-linen);
+}
+
+.ct-map-card iframe {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+  display: block;
+}
+
+.ct-map-overlay-card {
+  position: absolute;
+  z-index: 2;
+  left: 28px;
+  bottom: 28px;
+  max-width: 310px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px 26px;
+  box-shadow: var(--shadow-elevated);
+}
+
+.ct-map-kicker {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+  margin-bottom: 8px;
+}
+
+.ct-map-overlay-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ct-map-overlay-card p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--color-muted);
+  margin-bottom: 14px;
+}
+
+.ct-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  border-bottom: 1.5px solid var(--color-gold);
+  padding-bottom: 3px;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.ct-map-link:hover {
+  color: var(--color-ink);
+  border-color: var(--color-ink);
+}
+
+/* 4. FAQ ACCORDION */
+.ct-faq {
+  background-color: var(--color-bg);
+  padding: 104px 0 96px;
+}
+
+.ct-faq-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.ct-faq-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.ct-faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ct-faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  transition: color var(--transition);
+}
+
+.ct-faq-trigger:hover,
+.ct-faq-item.is-open .ct-faq-trigger {
+  color: var(--color-gold-deep);
+}
+
+.ct-faq-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-gold-deep);
+  flex-shrink: 0;
+  transition: all var(--transition);
+}
+
+.ct-faq-item.is-open .ct-faq-icon {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.ct-faq-answer {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  padding-bottom: 24px;
+  max-width: 680px;
+}
+
+/* =====================================================================
+   RESPONSIVE
+   ===================================================================== */
+@media (max-width: 1100px) {
+  .ct-main-grid,
+  .ct-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ct-hero {
+    min-height: 220px;
+    margin-top: 84px;
+  }
+
+  .ct-main {
+    padding: 68px 0;
+  }
+
+  .ct-cards,
+  .ct-field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ct-form-card {
+    padding: 28px 22px;
+  }
+
+  .ct-form-footer {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .ct-submit-btn {
+    justify-content: space-between;
+  }
+
+  .ct-map-section {
+    padding-top: 56px;
+  }
+
+  .ct-map-card {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ct-map-card iframe {
+    position: relative;
+    inset: auto;
+    height: 280px !important;
+  }
+
+  .ct-map-overlay-card {
+    position: static;
+    max-width: 100%;
+    border: none;
+    border-top: 1px solid var(--color-border);
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .ct-faq {
+    padding: 68px 0 56px;
+  }
+
+  .ct-faq-trigger {
+    font-size: 1rem;
+    padding: 20px 0;
+  }
+}

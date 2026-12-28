@@ -15,7 +15,7 @@ const navigationItems = [
     label: "Spaces",
     href: "#spaces",
     items: [
-      { label: "Living Room", href: "#spaces" },
+      { label: "Living Room", href: "/spaces/living-room" },
       { label: "Bedroom", href: "#spaces" },
       { label: "Dining", href: "#spaces" },
       { label: "Home Office", href: "#spaces" }
@@ -41,7 +41,7 @@ const navigationItems = [
   },
   {
     label: "Contact",
-    href: "#contact"
+    href: "/contact"
   }
 ];
 
