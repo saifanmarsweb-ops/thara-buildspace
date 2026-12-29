@@ -4,6 +4,7 @@ const expertiseItems = [
   {
     num: "01",
     title: "Interior Architecture",
+    href: "/expertise/interior-architecture",
     desc: "We shape interior environments through thoughtful spatial planning, architectural detailing, and a balanced approach to form and function."
   },
   {
@@ -67,28 +68,40 @@ export default function ExpertiseSection() {
           </div>
 
           <div className="struxora-expertise-list">
-            {expertiseItems.map((item) => (
-              <article className="struxora-expertise-row" key={item.num}>
-                <span className="struxora-exp-num">{item.num}</span>
-                <div className="struxora-exp-body">
-                  <h3>{item.title}</h3>
-                  <p>{item.desc}</p>
-                </div>
-                <span className="struxora-exp-arrow" aria-hidden="true">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <line x1="7" y1="17" x2="17" y2="7" />
-                    <polyline points="8 7 17 7 17 16" />
-                  </svg>
-                </span>
-              </article>
-            ))}
+            {expertiseItems.map((item) => {
+              const cardContent = (
+                <>
+                  <span className="struxora-exp-num">{item.num}</span>
+                  <div className="struxora-exp-body">
+                    <h3>{item.title}</h3>
+                    <p>{item.desc}</p>
+                  </div>
+                  <span className="struxora-exp-arrow" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="8 7 17 7 17 16" />
+                    </svg>
+                  </span>
+                </>
+              );
+
+              return item.href ? (
+                <a className="struxora-expertise-row" href={item.href} key={item.num}>
+                  {cardContent}
+                </a>
+              ) : (
+                <article className="struxora-expertise-row" key={item.num}>
+                  {cardContent}
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>

@@ -25,7 +25,7 @@ const navigationItems = [
     label: "Expertise",
     href: "#expertise",
     items: [
-      { label: "Interior Architecture", href: "#expertise" },
+      { label: "Interior Architecture", href: "/expertise/interior-architecture" },
       { label: "Residential Design", href: "#expertise" },
       { label: "Commercial Interiors", href: "#expertise" },
       { label: "Renovation & Remodeling", href: "#expertise" }

@@ -1,0 +1,861 @@
+/* =====================================================================
+   INTERIOR ARCHITECTURE PAGE (.ex-*) — Distinct Architectural Editorial
+   Cohesive with Thara Buildspace tokens (#C9A452 gold, fonts & radii)
+   ===================================================================== */
+
+.ex-page {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
+
+.ex-kicker {
+  display: inline-block;
+  font-family: var(--font-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
+
+.ex-kicker-gold {
+  color: var(--color-gold);
+}
+
+.ex-section-title {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  margin: 16px 0 0;
+}
+
+.ex-section-title.is-light {
+  color: var(--color-white);
+}
+
+.ex-lead {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 520px;
+}
+
+/* 1. HERO (Matches About / Contact / Living Room compact banner) */
+.ex-hero {
+  position: relative;
+  min-height: 260px;
+  margin-top: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background-color: #1c1915;
+}
+
+.ex-hero img {
+  object-fit: cover;
+  z-index: 1;
+}
+
+.ex-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 16, 13, 0.54) 0%,
+    rgba(18, 16, 13, 0.66) 100%
+  );
+  z-index: 2;
+}
+
+.ex-hero-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 40px 20px;
+}
+
+.ex-hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-white);
+}
+
+.ex-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.ex-breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.ex-breadcrumb strong {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+/* 2. OVERVIEW — Wide Cinema Editorial Header + Banner + 3-col Pillars */
+.ex-overview {
+  background-color: var(--color-bg-soft);
+  padding: 104px 0 96px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ex-ov-top {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items: end;
+  margin-bottom: 52px;
+}
+
+.ex-ov-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.ex-ov-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+  margin-bottom: 48px;
+}
+
+.ex-ov-banner img {
+  object-fit: cover;
+  z-index: 1;
+}
+
+.ex-ov-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 18, 15, 0.06) 35%,
+    rgba(20, 18, 15, 0.72) 100%
+  );
+  z-index: 2;
+}
+
+.ex-ov-banner-stats {
+  position: absolute;
+  z-index: 3;
+  left: 36px;
+  right: 36px;
+  bottom: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  color: var(--color-white);
+}
+
+.ex-ov-banner-stats strong {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  line-height: 1.05;
+}
+
+.ex-ov-banner-stats span {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.ex-ov-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--color-border-strong);
+  padding-top: 36px;
+  gap: 36px;
+}
+
+.ex-ov-pillar {
+  padding-right: 28px;
+  border-right: 1px solid var(--color-border);
+}
+
+.ex-ov-pillar:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.ex-ov-pnum {
+  display: inline-block;
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  margin-bottom: 12px;
+}
+
+.ex-ov-pillar h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ex-ov-pillar p {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+/* 3. DISCIPLINE MATRIX — Interactive Underline Tabs */
+.ex-scope {
+  background-color: var(--color-bg);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ex-scope-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: 44px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 24px;
+}
+
+.ex-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.ex-tab-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 2px;
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+  white-space: nowrap;
+}
+
+.ex-tab-btn:hover {
+  color: var(--color-ink);
+}
+
+.ex-tab-btn.is-active {
+  color: var(--color-gold-deep);
+  border-bottom-color: var(--color-gold);
+}
+
+.ex-tab-panel {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 48px;
+  align-items: center;
+  background-color: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+}
+
+.ex-tab-copy h3 {
+  font-size: clamp(1.55rem, 2.3vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.ex-tab-copy p {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  margin-bottom: 28px;
+}
+
+.ex-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ex-check-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-primary);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.ex-check-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.ex-tab-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-bg-linen);
+}
+
+.ex-tab-media img {
+  object-fit: cover;
+}
+
+/* 4. ENGAGEMENT MODELS — Editorial Fee Ledger Rows */
+.ex-fees {
+  background-color: #f0ece5;
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ex-fees-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+.ex-ledger {
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.ex-ledger-row {
+  display: grid;
+  grid-template-columns: 56px 1.15fr 1.45fr 190px 36px;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 26px;
+  border-bottom: 1px solid var(--color-border-strong);
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.ex-ledger-row:hover {
+  background-color: var(--color-white);
+}
+
+.ex-ledger-row.is-featured {
+  background-color: #191816;
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  border-bottom-color: transparent;
+  margin-top: 14px;
+}
+
+.ex-ledger-row.is-featured:hover {
+  background-color: #24211d;
+}
+
+.ex-ledger-num {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+}
+
+.ex-ledger-row.is-featured .ex-ledger-num {
+  color: var(--color-gold);
+}
+
+.ex-ledger-title h3 {
+  font-size: 1.24rem;
+  font-weight: 700;
+}
+
+.ex-ledger-row.is-featured .ex-ledger-title h3 {
+  color: var(--color-white);
+}
+
+.ex-ledger-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--color-gold);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ex-ledger-scope {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.ex-ledger-row.is-featured .ex-ledger-scope {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.ex-ledger-price {
+  text-align: right;
+}
+
+.ex-ledger-price strong {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+}
+
+.ex-ledger-row.is-featured .ex-ledger-price strong {
+  color: var(--color-gold);
+}
+
+.ex-ledger-price span {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.ex-ledger-row.is-featured .ex-ledger-price span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.ex-ledger-arrow {
+  font-size: 1.25rem;
+  color: var(--color-gold-deep);
+  text-align: right;
+  transition: transform var(--transition);
+}
+
+.ex-ledger-row.is-featured .ex-ledger-arrow {
+  color: var(--color-gold);
+}
+
+.ex-ledger-row:hover .ex-ledger-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* 5. DESIGN PRINCIPLES — 3-Column Portrait Gallery Cards */
+.ex-standards {
+  background-color: var(--color-bg);
+  padding: 104px 0;
+}
+
+.ex-standards-head {
+  margin-bottom: 48px;
+}
+
+.ex-portrait-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.ex-portrait-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ex-portrait-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg-linen);
+}
+
+.ex-portrait-img img {
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.ex-portrait-card:hover .ex-portrait-img img {
+  transform: scale(1.05);
+}
+
+.ex-portrait-num {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  font-family: var(--font-primary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  z-index: 2;
+}
+
+.ex-portrait-body h3 {
+  font-size: 1.24rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ex-portrait-body p {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+/* 6. DARK HORIZONTAL WORKFLOW BAND (#141210) */
+.ex-dark-process {
+  background-color: #141210;
+  color: var(--color-white);
+  padding: 104px 0;
+}
+
+.ex-dark-head {
+  margin-bottom: 60px;
+}
+
+.ex-h-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.ex-h-line {
+  position: absolute;
+  top: 23px;
+  left: 24px;
+  right: 24px;
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    var(--color-gold) 0%,
+    rgba(201, 164, 82, 0.35) 100%
+  );
+  z-index: 1;
+}
+
+.ex-h-step {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ex-h-node {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #141210;
+  border: 2px solid var(--color-gold);
+  color: var(--color-gold);
+  font-family: var(--font-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.ex-h-step h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.ex-h-step p {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+/* 7. FAQ ACCORDION */
+.ex-faq {
+  background-color: var(--color-bg);
+  padding: 104px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ex-faq-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.ex-faq-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-border);
+}
+
+.ex-faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ex-faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  transition: color var(--transition);
+}
+
+.ex-faq-trigger:hover,
+.ex-faq-item.is-open .ex-faq-trigger {
+  color: var(--color-gold-deep);
+}
+
+.ex-faq-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-gold-deep);
+  flex-shrink: 0;
+  transition: all var(--transition);
+}
+
+.ex-faq-item.is-open .ex-faq-icon {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.ex-faq-answer {
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  padding-bottom: 24px;
+  max-width: 680px;
+}
+
+/* 8. OTHER EXPERTISE */
+.ex-others {
+  background-color: var(--color-bg-soft);
+  padding: 96px 0 88px;
+}
+
+.ex-others-header {
+  margin-bottom: 40px;
+}
+
+.ex-others-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.ex-other-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.ex-other-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-soft);
+}
+
+.ex-other-num {
+  font-family: var(--font-primary);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+  margin-bottom: 6px;
+}
+
+.ex-other-card h3 {
+  font-size: 1.32rem;
+  font-weight: 700;
+}
+
+.ex-other-card p {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+  flex: 1;
+}
+
+.ex-other-link {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-primary);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+}
+
+/* =====================================================================
+   RESPONSIVE
+   ===================================================================== */
+@media (max-width: 1100px) {
+  .ex-ov-top,
+  .ex-scope-head,
+  .ex-fees-head,
+  .ex-tab-panel,
+  .ex-faq-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .ex-ledger-row {
+    grid-template-columns: 44px 1fr;
+    gap: 12px 18px;
+  }
+
+  .ex-ledger-scope,
+  .ex-ledger-price {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .ex-ledger-arrow {
+    display: none;
+  }
+
+  .ex-h-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ex-h-line {
+    display: none;
+  }
+
+  .ex-others-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .ex-ov-pillars,
+  .ex-portrait-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .ex-ov-pillar {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+    padding-right: 0;
+    padding-bottom: 24px;
+  }
+
+  .ex-ov-pillar:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .ex-hero {
+    min-height: 220px;
+    margin-top: 84px;
+  }
+
+  .ex-overview,
+  .ex-scope,
+  .ex-fees,
+  .ex-standards,
+  .ex-dark-process,
+  .ex-faq,
+  .ex-others {
+    padding: 68px 0;
+  }
+
+  .ex-ov-banner {
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-lg);
+  }
+
+  .ex-ov-banner-stats {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    gap: 20px;
+  }
+
+  .ex-ov-banner-stats strong {
+    font-size: 1.4rem;
+  }
+
+  .ex-tab-panel {
+    padding: 24px 20px;
+  }
+
+  .ex-ledger-row {
+    padding: 24px 18px;
+  }
+
+  .ex-h-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .ex-faq-trigger {
+    font-size: 1rem;
+    padding: 20px 0;
+  }
+}
