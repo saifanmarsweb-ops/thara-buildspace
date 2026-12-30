@@ -4,18 +4,13 @@ import Button from "./Button";
 const standards = [
   {
     number: "01",
-    title: "Transparent Process",
-    desc: "Clear budgets, honest material specifications, and weekly milestone updates at every stage."
+    title: "Modern Minimalism",
+    desc: "From modern minimalism and contemporary sophistication to traditional warmth, authentic craftsmanship and sustainable design, we explore styles and materials that reflect your personality and preferences."
   },
   {
     number: "02",
-    title: "Architectural Precision",
-    desc: "Every joint, lighting cove, and proportion is engineered to look effortless and age gracefully."
-  },
-  {
-    number: "03",
-    title: "Sustainable Materials",
-    desc: "Responsibly sourced timber, natural stone, and low-VOC finishes crafted for healthy living."
+    title: "Apartment",
+    desc: "Whether it is a compact apartment, an independent house, a luxury villa or a commercial establishment, we believe the best design is the one that feels right to you."
   }
 ];
 
@@ -62,14 +57,11 @@ export default function WhatWeDoSection() {
             </div>
 
             <h2 className="whatwedo-title" id="whatwedo-title">
-              We conduct all business with{" "}
-              <span className="text-gold">the highest standards</span>
+              From Contemporary Elegance to  <span className="text-gold">Timeless Traditions.</span> Your Style, Our Canvas.
             </h2>
 
             <p className="whatwedo-lead">
-              At Thara Buildspace, excellence is not an afterthought — it is the
-              foundation of every consultation, blueprint, and finished room we
-              deliver.
+              No two people are alike. So why should their spaces look the same?
             </p>
 
             <div className="whatwedo-pillars">

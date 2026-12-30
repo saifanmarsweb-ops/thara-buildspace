@@ -9,13 +9,13 @@ const navigationItems = [
   },
   {
     label: "About",
-    href: "/about"
+    href: "#"
   },
   {
     label: "Spaces",
     href: "#spaces",
     items: [
-      { label: "Living Room", href: "/spaces/living-room" },
+      { label: "Living Room", href: "#living-room" },
       { label: "Bedroom", href: "#spaces" },
       { label: "Dining", href: "#spaces" },
       { label: "Home Office", href: "#spaces" }
@@ -25,7 +25,7 @@ const navigationItems = [
     label: "Expertise",
     href: "#expertise",
     items: [
-      { label: "Interior Architecture", href: "/expertise/interior-architecture" },
+      { label: "Interior Architecture", href: "#interior-architecture" },
       { label: "Residential Design", href: "#expertise" },
       { label: "Commercial Interiors", href: "#expertise" },
       { label: "Renovation & Remodeling", href: "#expertise" }
@@ -38,10 +38,6 @@ const navigationItems = [
   {
     label: "Journal",
     href: "#stories"
-  },
-  {
-    label: "Contact",
-    href: "/contact"
   }
 ];
 

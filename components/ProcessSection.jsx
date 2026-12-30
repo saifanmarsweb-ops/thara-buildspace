@@ -6,32 +6,48 @@ import Image from "next/image";
 const serviceTabs = [
   {
     id: "01",
-    title: "Architectural Planning",
-    desc: "We analyze spatial flow, natural daylight, and structural harmony to lay a smart, future-proof foundation for every interior.",
+    title: "Personal Attention",
+    desc: "We listen, understand and design around your expectations.",
     image:
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
     alt: "Open architectural living room plan"
   },
   {
     id: "02",
-    title: "3D Visualization",
-    desc: "Photorealistic renders and tactile material boards let you walk through every texture, shadow, and proportion before execution begins.",
+    title: "Integrated Expertise",
+    desc: "Architecture, interiors, planning and consulting under one roof.",
     image:
       "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=80",
     alt: "Detailed interior design concept"
   },
   {
     id: "03",
-    title: "Interior Styling & Furnishings",
-    desc: "From custom millwork to curated statement furniture, lighting, and textiles, every layer feels intentional and lived-in.",
+    title: "Creative Flexibility",
+    desc: "Designs spanning modern, contemporary, traditional and sustainable styles.",
     image:
       "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80",
     alt: "Curated luxury interior styling"
   },
   {
     id: "04",
-    title: "Turnkey Project Execution",
-    desc: "Dedicated site supervision, artisan coordination, and transparent timelines ensure seamless delivery from sketch to handover.",
+    title: "Thoughtful Planning",
+    desc: "Practical decisions before execution begins.",
+    image:
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80",
+    alt: "Finished modern luxury residence"
+  },
+  {
+    id: "05",
+    title: "Quality Focus",
+    desc: "Attention to materials, finishes and workmanship.",
+    image:
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80",
+    alt: "Finished modern luxury residence"
+  },
+  {
+    id: "06",
+    title: "Connected Execution",
+    desc: "Coordination with relevant consultants, contractors and vendors within the agreed scope.",
     image:
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80",
     alt: "Finished modern luxury residence"
@@ -56,9 +72,7 @@ export default function ProcessSection() {
               OUR PROCESS &amp; APPROACH
             </div>
             <h2 className="section-heading" id="antra-services-title">
-              Explore Our <span className="text-gold">Comprehensive</span>
-              <br />
-              Interior Solutions
+              Why Choose<br />Thara <span className="text-gold">BuildSpace?</span>
             </h2>
           </div>
 

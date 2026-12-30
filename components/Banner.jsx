@@ -18,9 +18,8 @@ export default function Banner() {
             </div>
 
             <h1 className="hero-title" id="hero-title">
-              The Art Of <span className="text-gold">Stunning</span>
-              <br />
-              <span className="text-gold">Interior</span> Design
+              More Than Spaces. We Create <span className="text-gold">Experiences That Stay With You</span>
+              <span className="text-gold"> Designing Spaces</span> That Inspire. Building Relationships That Last.
             </h1>
           </div>
 
@@ -38,7 +37,7 @@ export default function Banner() {
               <h3>Project Excellence</h3>
               <p>We create timeless and sustainable architectural designs</p>
               <a href="#spaces" className="card-link">
-                Our Projects
+                Explore Our Services
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -58,12 +57,11 @@ export default function Banner() {
 
         <div className="hero-bottom">
           <p className="hero-subtext">
-            Whether it&apos;s your home, office, or a commercial project, we are
-            always dedicated to bringing your vision to life.
+            Architecture | Interior Design | Commercial Space Consulting | Space Planning & Management | Turnkey Execution | Renovation | Property Advisory
           </p>
 
           <Button href="#contact" variant="outline">
-            <span>Take Counsel</span>
+            <span>Discuss Your Project</span>
             <span className="btn-arrow">
               <svg
                 viewBox="0 0 24 24"

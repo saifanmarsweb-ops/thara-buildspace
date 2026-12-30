@@ -32,7 +32,11 @@ export default function AboutSection() {
 
             <div className="about-experience">
               <strong>26</strong>
-              <span>Years of<br />experience</span>
+              <span>
+                Years of
+                <br />
+                experience
+              </span>
             </div>
 
             <div className="about-image-left">
@@ -48,42 +52,32 @@ export default function AboutSection() {
 
           <div className="about-right">
             <h2 className="about-title" id="about-title">
-              We Shape <span className="text-gold">Interior Designs,</span>
+              Every Great Space
+              <span className="text-gold">
+                <br />
+                Begins With a Dream.
+              </span>
               <br />
-              <span className="text-gold">Crafting</span> Timeless And
+              <span className="text-gold">We Make</span>
               <br />
-              Inspiring Spaces
+              It Come Alive.
             </h2>
 
             <div className="about-content-row">
               <div className="about-text">
-                <p className="about-lead">
-                  Whether it&apos;s your home, office, or a commercial project,
-                  we are always dedicated to bringing your vision to life.
-                </p>
-                <p className="about-desc">
-                  Our mission is to create spaces that leave a lasting
-                  impression. We blend spatial architecture, natural light,
-                  bespoke joinery, and refined materials to craft environments
-                  that balance everyday comfort with enduring sophistication.
-                </p>
+                <div className="about-desc about-text-flex">
+                  <p>A home is more than walls and rooms. A workplace is more than desks and cabins. A property is more than an investment.</p>
+                  <p>At Thara BuildSpace, we bring together creativity, technical understanding and thoughtful planning to transform your vision into meaningful spaces.</p>
+                  <p>From designing dream homes and sophisticated interiors to transforming commercial spaces and exploring property development opportunities, we help turn ideas into reality.</p>
+                  <p>
+                    <i>We do not simply deliver what is expected. We strive to create something that makes you say, "This is even better than I imagined!"</i>
+                  </p>
+                </div>
 
-                <Button
-                  href="#philosophy"
-                  variant="outline"
-                  className="btn-outline-dark"
-                >
+                <Button href="#philosophy" variant="outline" className="btn-outline-dark">
                   <span>More About Us</span>
                   <span className="btn-arrow">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                    >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <line x1="7" y1="17" x2="17" y2="7" />
                       <polyline points="8 7 17 7 17 16" />
                     </svg>

@@ -12,10 +12,10 @@ function Brand({ compact = false }) {
         alt="Thara Buildspace Interior Design"
         className="brand-mark-img"
       />
-      <span className="brand-wordmark">
+      {/* <span className="brand-wordmark">
         <strong>THARA</strong>
         <small>BUILDSPACE</small>
-      </span>
+      </span> */}
     </a>
   );
 }
@@ -124,13 +124,13 @@ export default function Header() {
         <ul className="mobile-nav">
           {[
             { label: "Home", href: "/" },
-            { label: "About Us", href: "/about" },
+            { label: "About Us", href: "#about" },
             { label: "What We Do", href: "#what-we-do" },
             { label: "Browse by Space", href: "#spaces" },
             { label: "Our Expertise", href: "#expertise" },
             { label: "Featured Products", href: "#products" },
             { label: "Stories & Inspiration", href: "#stories" },
-            { label: "Contact", href: "/contact" }
+            { label: "Contact", href: "#contact" }
           ].map((item) => (
             <li key={item.label}>
               <a href={item.href} onClick={() => setMenuOpen(false)}>

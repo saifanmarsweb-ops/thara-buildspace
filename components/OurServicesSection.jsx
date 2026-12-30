@@ -7,32 +7,64 @@ import Button from "./Button";
 const services = [
   {
     num: "01",
-    title: "Residential Interior Design",
-    desc: "Tailored design services for private homes, including room makeovers and complete home transformations.",
+    title: "Architecture & Building Design",
+    desc: "Architectural planning and building design for independent houses, villas, apartments and commercial properties, including floor plans, elevations and 3D visualisations.",
     image:
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
     alt: "Warm contemporary residential living room interior"
   },
   {
     num: "02",
-    title: "Interior Consultation",
-    desc: "Collaborative planning sessions covering spatial layouts, material palettes, lighting strategy, and budget guidance.",
+    title: "Residential Interior Design",
+    desc: "Personalised home interiors, modular kitchens, wardrobes, living spaces and complete home design solutions that reflect your lifestyle and preferences.",
     image:
       "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=800&q=80",
     alt: "Modern interior design studio consultation and material review"
   },
   {
     num: "03",
-    title: "Commercial Space Design",
-    desc: "Functional, inspiring workplaces, boutiques, and hospitality interiors crafted to elevate brand identity.",
+    title: "Commercial Interior Design",
+    desc: "Functional and visually engaging interiors for corporate offices, IT workplaces, retail stores, showrooms, restaurants and hospitality spaces.",
     image:
       "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
     alt: "Bright modern commercial office interior"
   },
   {
     num: "04",
-    title: "Bespoke Joinery & Styling",
-    desc: "Custom millwork, curated furniture, and tactile finishing layers that give every room enduring character.",
+    title: "Commercial Space Consulting",
+    desc: "Assistance in evaluating and planning commercial properties based on location, accessibility, budget, business requirements and future growth.",
+    image:
+      "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80",
+    alt: "Curated custom furniture and minimalist interior styling"
+  },
+  {
+    num: "05",
+    title: "Space Planning & Management",
+    desc: "Smart layouts and efficient space utilisation for homes, offices and commercial establishments, making every square foot more purposeful.",
+    image:
+      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+    alt: "Warm contemporary residential living room interior"
+  },
+  {
+    num: "06",
+    title: "Turnkey Project Execution",
+    desc: "Coordinated project delivery covering design, material selection, vendor coordination, site execution and quality checks, based on the agreed scope.",
+    image:
+      "https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=800&q=80",
+    alt: "Modern interior design studio consultation and material review"
+  },
+  {
+    num: "07",
+    title: "Renovation & Remodelling",
+    desc: "Transforming existing homes, offices and commercial properties through improved layouts, contemporary designs and functional upgrades.",
+    image:
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+    alt: "Bright modern commercial office interior"
+  },
+  {
+    num: "08",
+    title: "Property Advisory & Development Consulting",
+    desc: "Preliminary property assessment, development potential evaluation, redevelopment planning and space utilisation consulting to support informed property decisions.",
     image:
       "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80",
     alt: "Curated custom furniture and minimalist interior styling"

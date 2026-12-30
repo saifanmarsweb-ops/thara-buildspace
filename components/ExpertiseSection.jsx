@@ -3,24 +3,24 @@ import Button from "./Button";
 const expertiseItems = [
   {
     num: "01",
-    title: "Interior Architecture",
+    title: "Listen & Understand",
     href: "/expertise/interior-architecture",
-    desc: "We shape interior environments through thoughtful spatial planning, architectural detailing, and a balanced approach to form and function."
+    desc: "Your vision, lifestyle, business needs, site details and budget. We take the time to understand every aspect of your project before we begin designing."
   },
   {
     num: "02",
-    title: "Residential Design",
-    desc: "From private apartments to luxury homes, we create comfortable living environments that reflect your lifestyle."
+    title: "Plan & Design",
+    desc: "Layouts, design directions, materials and practical possibilities. We create thoughtful and functional designs that reflect your vision and lifestyle."
   },
   {
     num: "03",
-    title: "Commercial Interiors",
-    desc: "We design professional and welcoming commercial spaces that strengthen brand identity and improve everyday experiences."
+    title: "Coordinate & Create",
+    desc: "Agreed project coordination, vendors and execution activities. We manage the entire process to ensure your project is delivered on time, within budget and to the highest standards."
   },
   {
     num: "04",
-    title: "Renovation & Remodeling",
-    desc: "We reimagine existing spaces with smart layouts, modern finishes, and carefully considered architectural improvements."
+    title: "Review & Handover",
+    desc: "Quality checks within the agreed scope and project handover. We ensure that your project is completed to the highest standards and that you are completely satisfied with the final result."
   }
 ];
 
@@ -36,16 +36,15 @@ export default function ExpertiseSection() {
           <div className="struxora-expertise-left">
             <div className="struxora-eyebrow">
               <span className="dot" />
-              <span>Our Expertise</span>
+              <span>The project journey</span>
             </div>
 
             <h2 className="struxora-title" id="expertise-title">
-              Thoughtful Design for Every Space.
+              Our Expertise.<br />One Connected Approach.
             </h2>
 
             <p className="struxora-desc">
-              We offer a complete range of interior design services, tailored to
-              transform spaces into meaningful experiences.
+              From the first conversation to the final handover, we bring multiple disciplines together to make your project journey more organised and seamless.
             </p>
 
             <Button href="#contact" variant="outline" className="btn-outline-dark">

@@ -136,7 +136,7 @@ export default function Footer() {
               <h4>Explore</h4>
               <ul>
                 <li><a href="/">Home</a></li>
-                <li><a href="/about">About</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#our-services">Services</a></li>
                 <li><a href="#spaces">Spaces</a></li>
                 <li><a href="#expertise">Expertise</a></li>
