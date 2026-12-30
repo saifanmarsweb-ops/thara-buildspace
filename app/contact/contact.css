@@ -492,7 +492,7 @@ a.ct-card:hover {
 @media (max-width: 640px) {
   .ct-hero {
     min-height: 220px;
-    margin-top: 84px;
+    margin-top: 64px;
   }
 
   .ct-main {
