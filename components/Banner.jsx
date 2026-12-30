@@ -1,9 +1,29 @@
 import Image from "next/image";
 import Button from "./Button";
 
+const marqueeItems = [
+  "Architecture",
+  "Interior Design",
+  "Commercial Space Consulting",
+  "Space Planning & Management",
+  "Turnkey Execution",
+  "Renovation",
+  "Property Advisory"
+];
+
 export default function Banner() {
   return (
     <section className="hero-banner" id="home" aria-labelledby="hero-title">
+      <img
+        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80"
+        alt="Luxury contemporary interior living space"
+        className="hero-bg-img"
+        width={1920}
+        height={1080}
+        loading="eager"
+        fetchPriority="high"
+        decoding="async"
+      />
       <div className="hero-overlay" />
       <div className="hero-watermark" aria-hidden="true">
         Interior
@@ -18,8 +38,7 @@ export default function Banner() {
             </div>
 
             <h1 className="hero-title" id="hero-title">
-              More Than Spaces. We Create <span className="text-gold">Experiences That Stay With You</span>
-              <span className="text-gold"> Designing Spaces</span> That Inspire. Building Relationships That Last.
+              More Than Spaces. <br />We Create <span className="text-gold">Experiences <br />That Stay With You</span>
             </h1>
           </div>
 
@@ -34,7 +53,7 @@ export default function Banner() {
               />
             </div>
             <div className="hero-card-body">
-              <h3>Project Excellence</h3>
+              <h2>Project Excellence</h2>
               <p>We create timeless and sustainable architectural designs</p>
               <a href="#spaces" className="card-link">
                 Explore Our Services
@@ -56,9 +75,32 @@ export default function Banner() {
         </div>
 
         <div className="hero-bottom">
-          <p className="hero-subtext">
-            Architecture | Interior Design | Commercial Space Consulting | Space Planning & Management | Turnkey Execution | Renovation | Property Advisory
-          </p>
+          <div className="hero-bottom-left">
+            <p className="hero-subtext">
+              Designing Spaces That Inspire. Building Relationships That Last.
+            </p>
+
+            <div className="hero-marquee" aria-label="Services overview">
+              <div className="hero-marquee-track">
+                <ul className="hero-marquee-group">
+                  {marqueeItems.map((item) => (
+                    <li key={`a-${item}`}>
+                      <span>{item}</span>
+                      <span className="hero-marquee-sep" aria-hidden="true">|</span>
+                    </li>
+                  ))}
+                </ul>
+                <ul className="hero-marquee-group" aria-hidden="true">
+                  {marqueeItems.map((item) => (
+                    <li key={`b-${item}`}>
+                      <span>{item}</span>
+                      <span className="hero-marquee-sep">|</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
 
           <Button href="#contact" variant="outline">
             <span>Discuss Your Project</span>

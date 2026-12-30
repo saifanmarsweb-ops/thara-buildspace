@@ -40,7 +40,8 @@ export default function ExpertiseSection() {
             </div>
 
             <h2 className="struxora-title" id="expertise-title">
-              Our Expertise.<br />One Connected Approach.
+              Our Expertise.<br />
+              <span className="text-gold">One Connected Approach.</span>
             </h2>
 
             <p className="struxora-desc">

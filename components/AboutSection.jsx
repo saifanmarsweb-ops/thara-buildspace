@@ -57,15 +57,13 @@ export default function AboutSection() {
                 <br />
                 Begins With a Dream.
               </span>
-              <br />
-              <span className="text-gold">We Make</span>
-              <br />
-              It Come Alive.
+
             </h2>
 
             <div className="about-content-row">
               <div className="about-text">
                 <div className="about-desc about-text-flex">
+                  <p className="text-gold">We Make It Come Alive.</p>
                   <p>A home is more than walls and rooms. A workplace is more than desks and cabins. A property is more than an investment.</p>
                   <p>At Thara BuildSpace, we bring together creativity, technical understanding and thoughtful planning to transform your vision into meaningful spaces.</p>
                   <p>From designing dream homes and sophisticated interiors to transforming commercial spaces and exploring property development opportunities, we help turn ideas into reality.</p>

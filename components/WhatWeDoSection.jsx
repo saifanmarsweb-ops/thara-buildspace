@@ -57,9 +57,10 @@ export default function WhatWeDoSection() {
             </div>
 
             <h2 className="whatwedo-title" id="whatwedo-title">
-              From Contemporary Elegance to  <span className="text-gold">Timeless Traditions.</span> Your Style, Our Canvas.
+              From Contemporary Elegance to  <span className="text-gold">Timeless Traditions.</span>
             </h2>
 
+            <p className="whatwedo-lead-f">Your Style, Our Canvas.</p>
             <p className="whatwedo-lead">
               No two people are alike. So why should their spaces look the same?
             </p>
@@ -67,7 +68,7 @@ export default function WhatWeDoSection() {
             <div className="whatwedo-pillars">
               {standards.map((item) => (
                 <div className="whatwedo-pillar" key={item.number}>
-                  <span className="pillar-num">{item.number}</span>
+                  {/* <span className="pillar-num">{item.number}</span> */}
                   <div>
                     <h3>{item.title}</h3>
                     <p>{item.desc}</p>

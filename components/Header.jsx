@@ -2,20 +2,21 @@
 
 import { useEffect, useState } from "react";
 import Button from "./Button";
-import Navigation from "./Navigation";
+import Navigation, { megaServices } from "./Navigation";
+import SocialLinks from "./SocialLinks";
 
 function Brand({ compact = false }) {
   return (
-    <a href="/" className={`brand-logo${compact ? " compact" : ""}`} aria-label="Thara Buildspace Home">
+    <a
+      href="/"
+      className={`brand-logo${compact ? " compact" : ""}`}
+      aria-label="Thara Buildspace Home"
+    >
       <img
         src="/images/thara-logo.png"
         alt="Thara Buildspace Interior Design"
         className="brand-mark-img"
       />
-      {/* <span className="brand-wordmark">
-        <strong>THARA</strong>
-        <small>BUILDSPACE</small>
-      </span> */}
     </a>
   );
 }
@@ -31,19 +32,19 @@ function MenuIcon() {
   );
 }
 
-function PhoneIcon() {
+function ThinChevron() {
   return (
     <svg
-      className="icon-phone"
-      viewBox="0 0 24 24"
+      className="nav-chevron-svg"
+      viewBox="0 0 16 16"
       fill="none"
       stroke="currentColor"
-      strokeWidth="1.8"
+      strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      <polyline points="4 6 8 10 12 6" />
     </svg>
   );
 }
@@ -51,6 +52,7 @@ function PhoneIcon() {
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 40);
@@ -79,17 +81,12 @@ export default function Header() {
           </div>
 
           <div className="header-right">
-            <a href="tel:+919876543210" className="header-phone">
-              <span className="phone-circle">
-                <PhoneIcon />
-              </span>
-              <span className="phone-meta">
-                <small>Call Us Phone</small>
-                <strong>(+91) 98765 43210</strong>
-              </span>
-            </a>
+            <SocialLinks
+              className="header-social-icons"
+              itemClass="header-social-btn"
+            />
 
-            <Button href="#contact">Get In Touch</Button>
+            <Button href="/#enquiry">Get In Touch</Button>
 
             <button
               className="icon-btn"
@@ -109,6 +106,7 @@ export default function Header() {
         className={`offcanvas${menuOpen ? " open" : ""}`}
         id="offcanvasMenu"
         aria-hidden={!menuOpen}
+        inert={!menuOpen}
       >
         <div className="offcanvas-header">
           <Brand compact />
@@ -121,29 +119,70 @@ export default function Header() {
             &times;
           </button>
         </div>
+
         <ul className="mobile-nav">
-          {[
-            { label: "Home", href: "/" },
-            { label: "About Us", href: "#about" },
-            { label: "What We Do", href: "#what-we-do" },
-            { label: "Browse by Space", href: "#spaces" },
-            { label: "Our Expertise", href: "#expertise" },
-            { label: "Featured Products", href: "#products" },
-            { label: "Stories & Inspiration", href: "#stories" },
-            { label: "Contact", href: "#contact" }
-          ].map((item) => (
-            <li key={item.label}>
-              <a href={item.href} onClick={() => setMenuOpen(false)}>
-                {item.label}
-              </a>
-            </li>
-          ))}
+          <li>
+            <a href="/#about" onClick={() => setMenuOpen(false)}>
+              About Us
+            </a>
+          </li>
+
+          <li className={`mobile-has-sub${mobileServicesOpen ? " is-open" : ""}`}>
+            <button
+              type="button"
+              className="mobile-sub-toggle"
+              aria-expanded={mobileServicesOpen}
+              onClick={() => setMobileServicesOpen((prev) => !prev)}
+            >
+              <span>Our Services</span>
+              <ThinChevron />
+            </button>
+
+            {mobileServicesOpen && (
+              <ul className="mobile-sub-list">
+                {megaServices.map((service) => (
+                  <li key={service.num}>
+                    <a href={service.href} onClick={() => setMenuOpen(false)}>
+                      <span className="mobile-sub-num">{service.num}</span>
+                      <span>{service.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+
+          <li>
+            <a href="/#spaces" onClick={() => setMenuOpen(false)}>
+              Portfolio
+            </a>
+          </li>
+          <li>
+            <a href="/#testimonials" onClick={() => setMenuOpen(false)}>
+              Testimonials
+            </a>
+          </li>
+          <li>
+            <a href="/#faq" onClick={() => setMenuOpen(false)}>
+              FAQs
+            </a>
+          </li>
+          <li>
+            <a href="/#enquiry" onClick={() => setMenuOpen(false)}>
+              Contact Us
+            </a>
+          </li>
         </ul>
+
         <div className="offcanvas-footer">
+          <SocialLinks
+            className="header-social-icons offcanvas-socials"
+            itemClass="header-social-btn"
+          />
           <p>
-            Call Us: <strong>(+91) 98765 43210</strong>
+            Call Us: <strong>+91 70226 64007</strong>
           </p>
-          <Button href="#contact" onClick={() => setMenuOpen(false)}>
+          <Button href="/#enquiry" onClick={() => setMenuOpen(false)}>
             Get In Touch
           </Button>
         </div>

@@ -52,7 +52,7 @@ export default function StoriesSection() {
           <div className="choroo-eyebrow">07 &mdash; From The Journal</div>
           <div className="choroo-header-row">
             <h2 className="choroo-title" id="stories-title">
-              Stories &amp; Inspiration
+              Stories &amp; <span className="text-gold">Inspiration</span>
             </h2>
             <a href="#contact" className="choroo-outline-btn">
               <span>View All Articles</span>

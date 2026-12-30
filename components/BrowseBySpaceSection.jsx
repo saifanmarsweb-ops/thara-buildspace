@@ -3,43 +3,43 @@ import Image from "next/image";
 const spaces = [
   {
     num: "01",
-    title: "Living Room",
-    subtitle: "Sofas, armchairs & statement accent pieces",
-    href: "/spaces/living-room",
+    title: "Welcoming environments",
+    subtitle: "Commercial - Salon",
+    href: "#",
     image:
-      "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa659eb79cc6cc76853d21d_Category(Living%20room)%20image.webp",
+      "images/space/Welcoming environments.webp",
     span: "space-tall"
   },
   {
     num: "02",
-    title: "Bedroom",
-    subtitle: "Beds, wardrobes & calming nightstands",
+    title: "Bedrooms with personality",
+    subtitle: "Residential - Bedroom",
     image:
-      "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa659a79d104f28ed8211c3_Category(Bedroom)%20image.webp",
+      "images/space/Bedrooms with personality.webp",
     span: "space-normal"
   },
   {
     num: "03",
-    title: "Dining",
-    subtitle: "Tables, chairs & elegant sideboards",
+    title: "Comfort with character",
+    subtitle: "Residential - Living Room",
     image:
-      "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa646039071f36b97e5e66c_Category(Dining)%20image.webp",
+      "images/space/Comfort with character.webp",
     span: "space-normal"
   },
   {
     num: "04",
-    title: "Storage",
-    subtitle: "Shelving, cabinets & smart organizers",
+    title: "Details that matter",
+    subtitle: "Residential - Bedroom",
     image:
-      "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa645dcc8e3decbefd792a2_Category(Storage)%20image.webp",
+      "images/space/Details that matter.webp",
     span: "space-normal"
   },
   {
     num: "05",
-    title: "Home Office",
-    subtitle: "Desks, task chairs & bookcases",
+    title: "Welcoming spaces",
+    subtitle: "Residential - Home",
     image:
-      "https://cdn.prod.website-files.com/6a9d0464a0d7718f54d814e3/6aa645b4ed5eeea13b547c23_Category(Home%20Office)%20image.webp",
+      "images/space/Welcoming spaces.webp",
     span: "space-normal"
   }
 ];
@@ -56,7 +56,7 @@ export default function BrowseBySpaceSection() {
           <div className="choroo-eyebrow">02 &mdash; Categories</div>
           <div className="choroo-header-row">
             <h2 className="choroo-title" id="spaces-title">
-              Browse by Space
+              Browse by <span className="text-gold">Space</span>
             </h2>
             <p className="choroo-subtitle">
               Carefully curated furniture for every room in your home.

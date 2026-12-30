@@ -8,7 +8,10 @@ import BrowseBySpaceSection from "../components/BrowseBySpaceSection";
 import ExpertiseSection from "../components/ExpertiseSection";
 import CraftsmanshipSection from "../components/CraftsmanshipSection";
 import FeaturedProductsSection from "../components/FeaturedProductsSection";
+import TestimonialsSection from "../components/TestimonialsSection";
+import HomeContactSection from "../components/HomeContactSection";
 import StoriesSection from "../components/StoriesSection";
+import HomeFaqSection from "../components/HomeFaqSection";
 import Footer from "../components/Footer";
 import BackToTop from "../components/BackToTop";
 
@@ -30,10 +33,12 @@ export default function HomePage() {
         {/* Struxora: Our Expertise + Craftsmanship (Middle centerpiece) */}
         <ExpertiseSection />
         <CraftsmanshipSection />
-
-        {/* Choroo: 03 — Featured Products (3-column) + Stories & Inspiration */}
-        <FeaturedProductsSection />
-        <StoriesSection />
+        <HomeContactSection />
+        {/* Choroo: 03 — Featured Products (3-column) + Testimonials + Stories & Inspiration */}
+        {/* <FeaturedProductsSection /> */}
+        <TestimonialsSection />
+        {/* <StoriesSection /> */}
+        <HomeFaqSection />
       </main>
 
       {/* Struxora: Let's Create Something Extraordinary. + Footer */}

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import SocialLinks from "./SocialLinks";
 
 function InstagramIcon() {
   return (
@@ -86,7 +87,7 @@ export default function Footer() {
               <a href="mailto:hello@tharabuildspace.com" className="btn-gold">
                 Start a Project
               </a>
-              <a href="tel:+919876543210" className="btn-cta-light-outline">
+              <a href="tel:+917022664007" className="btn-cta-light-outline">
                 Contact Our Studio
               </a>
             </div>
@@ -104,10 +105,10 @@ export default function Footer() {
                   src="/images/thara-logo.png"
                   alt="Thara Buildspace Interior Design"
                 />
-                <span>
+                {/* <span>
                   <strong>THARA BUILDSPACE</strong>
                   <small>INTERIOR DESIGN</small>
-                </span>
+                </span> */}
               </a>
               <h3 className="footer-tagline">Spaces Designed to Inspire.</h3>
               <p className="footer-bio">
@@ -115,21 +116,7 @@ export default function Footer() {
                 timeless aesthetics, and purposeful design.
               </p>
 
-              <div className="footer-social-icons" aria-label="Social media">
-                {socials.map(({ name, href, Icon }) => (
-                  <a
-                    key={name}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="footer-social-btn"
-                    aria-label={name}
-                    title={name}
-                  >
-                    <Icon />
-                  </a>
-                ))}
-              </div>
+              <SocialLinks />
             </div>
 
             <div className="struxora-footer-col">
@@ -155,12 +142,12 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a className="footer-contact-link" href="tel:+919876543210">
+                  <a className="footer-contact-link" href="tel:+917022664007">
                     <PhoneIcon />
-                    <span>(+91) 98765 43210</span>
+                    <span>+91 70226 64007</span>
                   </a>
                 </li>
-                <li>Hyderabad, Telangana, India</li>
+                <li>#203/2, 1st Floor, Chowdappa Nilaya, Near Kodhandarama Temple, Doddanekundi Main Road, Doddanekundi, Bangalore-560037</li>
               </ul>
             </div>
 

@@ -20,7 +20,7 @@
 .ab2-hw-header p,
 .ab2-hw-text p {
   font-family: var(--font-body);
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   font-weight: 400;
   line-height: 1.7;
 }
@@ -47,7 +47,7 @@
 .ab2-hero {
   position: relative;
   min-height: 260px;
-  margin-top: 108px;
+  margin-top: 90px;
   display: flex;
   align-items: center;
   justify-content: center;

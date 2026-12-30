@@ -69,7 +69,7 @@ export default function FeaturedProductsSection() {
           <div className="choroo-eyebrow">03 &mdash; Featured Products</div>
           <div className="choroo-header-row">
             <h2 className="choroo-title" id="products-title">
-              Pieces Made To Live With
+              Pieces Made To <span className="text-gold">Live With</span>
             </h2>
             <a href="#contact" className="choroo-outline-btn">
               <span>View All Products</span>
